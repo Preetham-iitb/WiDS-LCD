@@ -1,0 +1,2 @@
+[console_scripts]
+cone = cone_detector.cone:main

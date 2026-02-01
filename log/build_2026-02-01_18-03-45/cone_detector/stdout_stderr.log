@@ -1,0 +1,18 @@
+running egg_info
+writing ../build/cone_detector/cone_detector.egg-info/PKG-INFO
+writing dependency_links to ../build/cone_detector/cone_detector.egg-info/dependency_links.txt
+writing entry points to ../build/cone_detector/cone_detector.egg-info/entry_points.txt
+writing requirements to ../build/cone_detector/cone_detector.egg-info/requires.txt
+writing top-level names to ../build/cone_detector/cone_detector.egg-info/top_level.txt
+reading manifest file '../build/cone_detector/cone_detector.egg-info/SOURCES.txt'
+writing manifest file '../build/cone_detector/cone_detector.egg-info/SOURCES.txt'
+running build
+running build_py
+running install
+running install_lib
+running install_egg_info
+removing '/home/ubuntu/WiDS-LCD/install/cone_detector/lib/python3.12/site-packages/cone_detector-0.0.0-py3.12.egg-info' (and everything under it)
+Copying ../build/cone_detector/cone_detector.egg-info to /home/ubuntu/WiDS-LCD/install/cone_detector/lib/python3.12/site-packages/cone_detector-0.0.0-py3.12.egg-info
+running install_scripts
+Installing cone script to /home/ubuntu/WiDS-LCD/install/cone_detector/lib/cone_detector
+writing list of installed files to '/home/ubuntu/WiDS-LCD/build/cone_detector/install.log'

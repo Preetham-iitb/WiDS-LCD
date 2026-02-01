@@ -1,0 +1,20 @@
+[0.874s] Invoking command in '/home/ubuntu/WiDS-LCD/cone_detector': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ubuntu/WiDS-LCD/build/cone_detector/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/WiDS-LCD/install/cone_detector/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/cone_detector build --build-base /home/ubuntu/WiDS-LCD/build/cone_detector/build install --record /home/ubuntu/WiDS-LCD/build/cone_detector/install.log --single-version-externally-managed
+[1.041s] running egg_info
+[1.052s] writing ../build/cone_detector/cone_detector.egg-info/PKG-INFO
+[1.052s] writing dependency_links to ../build/cone_detector/cone_detector.egg-info/dependency_links.txt
+[1.052s] writing entry points to ../build/cone_detector/cone_detector.egg-info/entry_points.txt
+[1.052s] writing requirements to ../build/cone_detector/cone_detector.egg-info/requires.txt
+[1.052s] writing top-level names to ../build/cone_detector/cone_detector.egg-info/top_level.txt
+[1.075s] reading manifest file '../build/cone_detector/cone_detector.egg-info/SOURCES.txt'
+[1.076s] writing manifest file '../build/cone_detector/cone_detector.egg-info/SOURCES.txt'
+[1.076s] running build
+[1.076s] running build_py
+[1.076s] running install
+[1.080s] running install_lib
+[1.091s] running install_egg_info
+[1.103s] removing '/home/ubuntu/WiDS-LCD/install/cone_detector/lib/python3.12/site-packages/cone_detector-0.0.0-py3.12.egg-info' (and everything under it)
+[1.103s] Copying ../build/cone_detector/cone_detector.egg-info to /home/ubuntu/WiDS-LCD/install/cone_detector/lib/python3.12/site-packages/cone_detector-0.0.0-py3.12.egg-info
+[1.104s] running install_scripts
+[1.191s] Installing cone script to /home/ubuntu/WiDS-LCD/install/cone_detector/lib/cone_detector
+[1.191s] writing list of installed files to '/home/ubuntu/WiDS-LCD/build/cone_detector/install.log'
+[1.209s] Invoked command in '/home/ubuntu/WiDS-LCD/cone_detector' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ubuntu/WiDS-LCD/build/cone_detector/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/WiDS-LCD/install/cone_detector/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/cone_detector build --build-base /home/ubuntu/WiDS-LCD/build/cone_detector/build install --record /home/ubuntu/WiDS-LCD/build/cone_detector/install.log --single-version-externally-managed
